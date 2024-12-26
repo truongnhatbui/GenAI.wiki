@@ -1,0 +1,1 @@
+Generative AI applications with RAG and LangChain
